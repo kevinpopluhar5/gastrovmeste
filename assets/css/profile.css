@@ -1,0 +1,142 @@
+.venue-page {padding-top:23px;padding-bottom:50px}
+.venue-breadcrumb {display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:#786b5d;margin-bottom:16px}
+.venue-breadcrumb a {color:#75513c;text-decoration:none}
+.venue-breadcrumb a:hover {color:#a0442c;text-decoration:underline}
+.venue-breadcrumb .bi {font-size:10px;color:#a89a87}
+.venue-breadcrumb span {color:var(--ink);font-weight:550;overflow-wrap:anywhere}
+.venue-header.detail-hero.card {
+  display:grid;grid-template-columns: minmax(0, .8fr) minmax(0, 1.65fr);
+  align-items:center;gap:28px;padding:17px;background:var(--paper);color:var(--ink);
+  border:1px solid #e1d5c6;border-radius:10px;overflow:hidden;
+}
+.venue-header .venue-photo {height:188px;min-width:0;overflow:hidden;border-radius:6px;background:#e8dfd3}
+.venue-header .venue-photo img {width:100%;height:100%;object-fit:cover;border-radius:0}
+.venue-intro {min-width:0;padding:4px 12px 4px 0}
+.venue-header .venue-category {margin:0 0 7px;color:#8b603d;font-size:13px;font-weight:650;line-height:1.4}
+.venue-category span {margin:0 4px;color:#a28b72}
+.venue-header h1 {font-size:clamp(29px,3.2vw,43px);line-height:1.12;letter-spacing:-.035em;margin:0 0 10px;overflow-wrap:anywhere;color:var(--ink)}
+.venue-address-link {display:inline-flex;align-items:baseline;gap:6px;color:#78675a;font-size:14px;overflow-wrap:anywhere}
+.venue-address-link:hover {color:#a0442c}
+.venue-address-link .bi {flex:none;color:#9b6742}
+.venue-actions {display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.venue-actions .btn {min-height:42px}
+.venue-header .favorite {color:#8f432d;border:1px solid #d5c2ad;min-width:42px;padding:8px 11px;background:transparent}
+.venue-content {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start;gap:20px;margin-top:20px}
+.venue-sidebar {display:grid;min-width:0;gap:16px}
+.venue-card.panel.card {min-width:0;margin:0;padding:22px;border:1px solid #e1d5c6;border-radius:9px;background:var(--paper)}
+.venue-card h2 {font-size:27px;line-height:1.18;letter-spacing:-.025em;margin:0 0 13px}
+.venue-menu-head {display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.venue-menu-head h2 {margin-bottom:4px}
+.venue-menu-head p {font-size:13px;color:var(--muted)}
+.venue-menu .date-strip {margin-bottom:13px;overflow-x:auto}
+.venue-menu-group {padding-top:15px}
+.venue-menu-group h3 {font-family:var(--sans);font-weight:650;font-size:12px;letter-spacing:.015em;color:#876447;margin:0 0 6px}
+.venue-menu .dish {gap:12px;padding:11px 0;border-bottom:1px solid #ece3d9}
+.venue-menu-group .dish:last-child {border-bottom:0}
+.venue-menu-group+.venue-menu-group {border-top:1px solid #e4d7c8;margin-top:4px}
+.venue-menu .dish-title {font-size:15px;overflow-wrap:anywhere}
+.venue-menu .dish .price {white-space:nowrap;flex:none}
+.venue-description {font-size:14px;color:#51453a;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;margin-bottom:15px}
+.venue-info-list {margin:0}
+.venue-info-list>div {display:grid;grid-template-columns:minmax(0,1fr);gap:3px;padding:11px 0;border-top:1px solid #ece3d9}
+.venue-info-list>div:last-child {padding-bottom:0}
+.venue-info-list dt {display:flex;gap:7px;align-items:center;font-size:12px;font-weight:650;color:#846647}
+.venue-info-list dt .bi {font-size:14px}
+.venue-info-list dd {margin:0 0 0 21px;font-size:14px;color:#3e3027;overflow-wrap:anywhere}
+.venue-info-list dd a {color:#88452d;text-decoration:underline;text-underline-offset:3px}
+.venue-hours {white-space:pre-line}
+.venue-map-card h2 {display:flex;align-items:center;gap:8px;font-size:25px;margin-bottom:8px}
+.venue-map-card h2 .bi {font-size:19px;color:#987148}
+.venue-map-address {font-size:13px;color:var(--muted);margin:0 0 12px;overflow-wrap:anywhere}
+.venue-map {overflow:hidden;position:relative;min-height:185px;border-radius:6px;border:1px solid #dfd3c3;background:#f2ede4}
+.venue-map-placeholder {min-height:185px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:16px}
+.venue-map-pin {display:grid;place-items:center;width:34px;height:34px;color:#9a633d;font-size:25px}
+.venue-map-placeholder strong {display:block;font:500 21px var(--serif);color:var(--ink)}
+.venue-map-placeholder small {display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.venue-map-placeholder .btn {margin-top:5px;min-height:36px;background:var(--paper);color:#754a30;border:1px solid #c9b297}
+.venue-map iframe {display:block;width:100%;height:240px;border:0}
+.venue-map-note {font-size:12px;line-height:1.4;color:var(--muted);margin-top:10px}
+.venue-directions {display:flex;align-items:center;gap:7px;padding-top:13px;color:#93452e;font-size:13px;font-weight:650}
+.venue-directions .bi:last-child {margin-left:auto}
+.venue-directions:hover {color:#6c301f}
+.venue-edit-form {display:grid;gap:16px}
+.venue-edit-form>.btn {justify-self:start}
+.venue-edit-card.panel.card {margin:0}
+.venue-edit-card h2 {font-size:24px;margin-bottom:15px}
+.venue-photo-edit {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:start}
+.venue-photo-preview {border:1px solid #ded5c8;border-radius:7px;overflow:hidden;background:#eee7db;aspect-ratio:16/10}
+.venue-photo-preview img {width:100%;height:100%;object-fit:cover}
+.venue-photo-controls {min-width:0;display:grid;gap:9px}
+.venue-photo-controls .field {margin:0}
+.venue-photo-feedback {min-height:1.2em;font-size:12px;color:#866443}
+.venue-edit-card .muted {font-size:13px;line-height:1.5}
+.venue-map-editor-link {display:inline-flex;align-items:center;gap:7px;margin-top:13px}
+@media(max-width:850px) {
+  .venue-content {grid-template-columns:minmax(0,1fr)}
+  .venue-sidebar {grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+@media(max-width:600px) {
+  .venue-page {padding-top:15px;padding-bottom:30px}
+  .venue-breadcrumb {gap:6px;font-size:11px;margin-bottom:12px}
+  .venue-header.detail-hero.card {grid-template-columns:minmax(0,1fr);gap:12px;padding:11px;border-radius:8px}
+  .venue-header .venue-photo {height:142px}
+  .venue-intro {padding:2px 3px 4px}
+  .venue-header h1 {font-size:28px;margin-bottom:8px}
+  .venue-header .venue-category {font-size:12px;margin-bottom:5px}
+  .venue-address-link {font-size:13px}
+  .venue-actions {margin-top:13px;gap:8px}
+  .venue-actions .btn {min-height:42px;font-size:12px;padding:9px 12px}
+  .venue-content {gap:13px;margin-top:14px}
+  .venue-sidebar {grid-template-columns:minmax(0,1fr);gap:13px}
+  .venue-card.panel.card {padding:15px}
+  .venue-card h2 {font-size:25px}
+  .venue-menu .date-strip {margin-bottom:9px}
+  .venue-menu .dish-title {font-size:14px}
+  .venue-menu-group {padding-top:12px}
+  .venue-photo-edit {grid-template-columns:minmax(0,1fr);gap:12px}
+  .venue-edit-form>.btn {width:100%}
+}
+.venue-file-picker {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.venue-file-picker .btn {cursor:pointer;min-height:42px}
+.venue-file-picker:focus-within .btn {outline:3px solid #ac7849;outline-offset:3px}
+.venue-file-name {font-size:12px;color:var(--muted);max-width:100%;overflow-wrap:anywhere}
+.venue-map-placeholder .venue-map-provider {font-size:10px;color:#87796b;margin:0}
+.venue-photo-heading {display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:15px}
+.venue-photo-heading h2 {margin-bottom:5px}
+.venue-photo-heading p {margin:0}
+.venue-photo-panel .venue-photo-edit {grid-template-columns:minmax(0, .8fr) minmax(0,1.2fr);gap:22px;align-items:center}
+.venue-photo-panel .venue-photo-preview {aspect-ratio:16/10;max-height:230px;display:grid;place-items:center}
+.venue-photo-panel .venue-photo-preview img {height:100%;width:100%;object-fit:cover}
+.venue-photo-panel .venue-photo-preview [hidden],.venue-photo-panel [hidden] {display:none!important}
+.venue-photo-empty {width:100%;height:100%;min-height:130px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;color:#a38b73;background:#f2ece3;font-size:13px}
+.venue-photo-empty .bi {font-size:30px}
+.venue-photo-controls {gap:8px}
+.venue-photo-state {font-size:13px;font-weight:650;color:#785b42}
+.venue-photo-buttons {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.venue-photo-buttons .btn {cursor:pointer;min-height:42px}
+.venue-photo-buttons:focus-within #venue-photo-pick:focus-visible {outline:3px solid #ac7849;outline-offset:3px}
+#venue-photo-input:focus-visible+#venue-photo-pick {outline:3px solid #ac7849;outline-offset:3px}
+.venue-photo-feedback:empty,.venue-file-name:empty {display:none}
+#venue-photo-undo {justify-self:start;min-height:35px;font-size:12px}
+.venue-stock-details {border-top:1px solid #e8ddce;padding-top:9px;margin-top:3px}
+.venue-stock-details summary {display:flex;align-items:center;gap:7px;list-style:none;cursor:pointer;font-size:12px;color:#78543a;font-weight:650}
+.venue-stock-details summary::-webkit-details-marker {display:none}
+.venue-stock-details summary .bi:last-child {margin-left:auto;transition:transform .18s}
+.venue-stock-details[open] summary .bi:last-child {transform:rotate(180deg)}
+.venue-stock-details .field {margin-top:9px}
+.venue-header.detail-hero.venue-without-photo {grid-template-columns:minmax(0,1fr);padding:22px}
+.venue-media-empty {display:grid;place-items:center;background:#eee7dc;color:#aa9378;font-size:22px;flex:none}
+.venue-media-empty.thumb {width:55px;height:55px;border-radius:6px}
+.venue-media-empty.venue-card-empty {width:100%;height:154px;font-size:32px}
+.venue-media-empty.portal-photo-empty {width:44px;height:44px;border-radius:6px}
+.lunch-winner-image .venue-media-empty {width:100%;height:100%}
+@media(max-width:650px) {
+  .venue-photo-panel .venue-photo-edit {grid-template-columns:1fr;gap:13px}
+  .venue-photo-panel .venue-photo-preview {max-height:205px}
+  .venue-photo-buttons {display:grid;grid-template-columns:1fr auto}
+  .venue-photo-buttons .btn {font-size:12px;padding:9px 10px}
+  .venue-header.detail-hero.venue-without-photo {padding:16px}
+}
+.venue-photo-pending-actions {display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.venue-photo-pending-actions .btn {min-height:36px;font-size:12px;padding:7px 10px}
+.venue-photo-pending-actions:has(>button:not([hidden])) {margin-top:3px}

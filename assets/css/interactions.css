@@ -1,0 +1,153 @@
+:root {
+  --motion-fast:160ms;
+  --motion-normal:260ms;
+  --motion-ease:cubic-bezier(.2,.72,.25,1);
+  --hover-line:#c5a27c;
+  --hover-shadow:0 7px 20px rgba(62,37,23,.075);
+}
+.btn:not(:disabled),.ribbon-city,.city-link,.portal-periods button,.mobile-bottom .nav-link,.sidebar .nav-link,.portal-nav-group a,.portal-sidebar-end a,.portal-sidebar-end button {
+  transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,color var(--motion-fast) ease,box-shadow var(--motion-fast) ease,transform var(--motion-fast) var(--motion-ease);
+}
+.menu-card,.restaurant-card,.region.card,.lunch-pick.card,.portal-kpi.card,.metric.card {
+  transition:border-color var(--motion-normal) ease,box-shadow var(--motion-normal) ease,transform var(--motion-normal) var(--motion-ease);
+}
+.site-navbar .nav-link,.text-link,.footer a,.legal-back,.legal-toc a,.hero-links a {
+  transition:color var(--motion-fast) ease,text-decoration-color var(--motion-fast) ease;
+}
+.text-link .bi,.btn .bi,.city-link .bi,.hero-links .bi,.site-navbar .nav-link .bi {
+  transition:transform var(--motion-normal) var(--motion-ease),color var(--motion-fast) ease;
+}
+.searchbar {
+  transition:border-color var(--motion-fast) ease,box-shadow var(--motion-normal) var(--motion-ease);
+}
+.searchbar:focus-within {border-color:#b78e5d;box-shadow:0 0 0 3px rgba(208,170,113,.23)}
+.form-control,.form-select {
+  transition:border-color var(--motion-fast) ease,box-shadow var(--motion-normal) var(--motion-ease),background-color var(--motion-fast) ease;
+}
+.menu-card:focus-within,.restaurant-card:focus-within,.region.card:focus-within {
+  border-color:#c49b71;
+  box-shadow:0 0 0 2px rgba(174,123,73,.09);
+}
+.mobile-bottom .nav-link {position:relative}
+.mobile-bottom .nav-link.active::after {
+  content:"";
+  position:absolute;
+  top:-5px;
+  left:50%;
+  width:22px;
+  height:2px;
+  background:#eac48b;
+  border-radius:2px;
+  transform:translateX(-50%);
+}
+.home-results .results-enter {
+  animation:gvm-results-in 380ms var(--motion-ease) both;
+}
+.favorite-pop .bi {
+  animation:gvm-favorite-pop 420ms var(--motion-ease) both;
+}
+@keyframes gvm-results-in {
+  from {opacity:.55;transform:translateY(7px)}
+  to {opacity:1;transform:translateY(0)}
+}
+@keyframes gvm-favorite-pop {
+  0% {transform:scale(.8)}
+  38% {transform:scale(1.3)}
+  70% {transform:scale(.94)}
+  100% {transform:scale(1)}
+}
+@media (hover:hover) and (pointer:fine) {
+  .btn:not(:disabled):hover {
+    transform:translateY(-1px);
+    box-shadow:0 4px 10px rgba(76,45,24,.10);
+  }
+  .btn:not(:disabled):active {
+    transform:translateY(0) scale(.98);
+    box-shadow:none;
+  }
+  .menu-card:hover,.restaurant-card:hover {
+    transform:translateY(-3px);
+    border-color:var(--hover-line);
+    box-shadow:var(--hover-shadow);
+  }
+  .restaurant-card>a img {
+    transition:transform 420ms var(--motion-ease);
+  }
+  .restaurant-card:hover>a img {transform:scale(1.055)}
+  .region.card:hover,.lunch-pick.card:hover {
+    border-color:#cdb08a;
+    box-shadow:0 4px 14px rgba(64,43,27,.05);
+  }
+  .menu-card-head h3 a:hover,.text-link:hover,.legal-back:hover {
+    color:#a34329;
+  }
+  .text-link:hover .bi-arrow-right,.btn:hover .bi-arrow-right {transform:translateX(3px)}
+  .text-link:hover .bi-arrow-left,.btn:hover .bi-arrow-left {transform:translateX(-3px)}
+  .hero-links a:hover {color:#ffe0a6}
+  .hero-links .hero-text-action:hover {background:transparent;box-shadow:none;color:#ffe0a6}
+  .site-navbar .nav-link:hover {color:var(--brown)}
+  .site-navbar .nav-link:hover .bi {transform:translateY(-2px)}
+  .quick-grid .btn.quick-link:not([aria-pressed=true]):hover {
+    background:#f6eadb;
+    border-color:#ba936b;
+    box-shadow:0 3px 9px rgba(73,45,21,.07);
+  }
+  .quick-grid .btn.quick-link:hover .bi {transform:translateY(-1px)}
+  .quick-grid .btn.quick-link[aria-pressed=true]:hover {background:#513326;box-shadow:none;transform:none}
+  .ribbon-city:not(.current):hover {background:#f3e5d1;color:#873f2a}
+  .ribbon-city.current:hover {background:#5a3b2a}
+  .date-strip .day.btn:not(.selected):hover {
+    background:#f7ecdb;
+    box-shadow:inset 0 0 0 1px #dcc2a2;
+    transform:none;
+  }
+  .date-strip .day.btn.selected:hover {background:#78321f;color:#fff;transform:none}
+  .date-strip .day.btn:hover {box-shadow:none}
+  .btn.favorite:hover {
+    background:#f4e3d8;
+    border-color:#e4cbb7;
+    box-shadow:none;
+    transform:none;
+  }
+  .btn.favorite:hover .bi {transform:scale(1.15)}
+  .detail-hero .btn.favorite:hover {color:#94452e}
+  .filter-toggle.btn:hover {border-color:#b1855c;background:#f1e4d4;box-shadow:none}
+  .city-link:hover {background:#fbf4e8;padding-inline:0;color:#8f4029}
+  .city-link:hover .bi-arrow-up-right {transform:translate(2px,-2px)}
+  .lunch-menu-link.btn:hover {background:#f3e5d1}
+  .portal-kpi:hover,.metric.card:hover {border-color:#d6bba0;box-shadow:0 3px 13px rgba(64,43,27,.05)}
+  .portal-nav-group a:not(.selected):hover,.portal-sidebar-end a:hover,.portal-sidebar-end button:hover {background:#ffffff17}
+  .sidebar .nav-link:not(.active):hover {background:#ffffff10;color:#fff}
+  .portal-periods button:not(.selected):hover {background:#f7eee3}
+  .footer a:not(.brand):hover {color:#eac48b;text-decoration:underline;text-underline-offset:3px}
+  .legal-toc a:hover {text-decoration:underline;text-underline-offset:3px}
+}
+@media (min-width:1200px) and (hover:hover) and (pointer:fine) {
+  .site-navbar .nav-links .nav-link:not(.mobile-only)::after {
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:17px;
+    height:2px;
+    border-radius:2px;
+    background:var(--brown);
+    transform:scaleX(0);
+    transform-origin:left;
+    transition:transform var(--motion-normal) var(--motion-ease);
+  }
+  .site-navbar .nav-links .nav-link.active::after,.site-navbar .nav-links .nav-link:hover::after {transform:scaleX(1)}
+}
+@media (hover:none),(pointer:coarse) {
+  .menu-card:hover,.restaurant-card:hover {transform:none;box-shadow:none}
+  .menu-card:hover {border-color:#e1d3c0}
+  .restaurant-card:hover>a img {transform:none}
+  .btn:not(:disabled):hover {transform:none;box-shadow:none}
+  .quick-grid .btn.quick-link:not([aria-pressed=true]):hover {background:var(--paper)}
+  .ribbon-city:not(.current):hover {background:transparent;color:#523525}
+  .btn:not(:disabled):active,.ribbon-city:active,.mobile-bottom .nav-link:active {transform:scale(.98)}
+}
+@media (prefers-reduced-motion:reduce) {
+  .home-results .results-enter,.favorite-pop .bi {animation:none!important}
+  .btn:not(:disabled):hover,.btn:not(:disabled):active,.menu-card:hover,.restaurant-card:hover,.restaurant-card:hover>a img,.text-link:hover .bi,.btn:hover .bi,.site-navbar .nav-link:hover .bi,.city-link:hover .bi,.ribbon-city:active,.mobile-bottom .nav-link:active {transform:none}
+}
